@@ -1,0 +1,24 @@
+info:
+  name: Register
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8000/api/v1/register
+  body:
+    type: json
+    data: |-
+      {
+        "name": "user1",
+        "email": "userone@gmail.com",
+        "password": "12345678",
+        "password_confirmation": "12345678"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

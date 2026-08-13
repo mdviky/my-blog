@@ -1,0 +1,27 @@
+info:
+  name: Create Post
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: http://localhost:8000/api/v1/posts
+  headers:
+    - name: Authorization
+      value: Bearer 2|WZ0TyrwSjFDNDDVWHKQmGpeH3bNZb3dehq04R5w3fb6eab4b
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Test post with tags",
+        "body": "This is a Test body with tags",
+        "status": "published",
+        "tags": [1,2]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

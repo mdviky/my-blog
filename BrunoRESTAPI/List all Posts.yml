@@ -1,0 +1,21 @@
+info:
+  name: List all Posts
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8000/api/v1/posts/
+  headers:
+    - name: Authorization
+      value: Bearer 2|WZ0TyrwSjFDNDDVWHKQmGpeH3bNZb3dehq04R5w3fb6eab4b
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

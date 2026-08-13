@@ -1,0 +1,24 @@
+info:
+  name: Create comment
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: http://localhost:8000/api/v1/posts/1/comments
+  headers:
+    - name: Authorization
+      value: Bearer 2|WZ0TyrwSjFDNDDVWHKQmGpeH3bNZb3dehq04R5w3fb6eab4b
+  body:
+    type: json
+    data: |-
+      {
+        "body": "This is a comment by vignesh"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
